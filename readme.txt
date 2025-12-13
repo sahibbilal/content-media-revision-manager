@@ -7,7 +7,7 @@ Stable tag: 1.0.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
-Track and manage versions of posts, pages, WooCommerce products, and media files with rollback, diff views, and auto backups.
+Track and manage versions of posts, pages, and media files with rollback, diff views, and auto backups.
 
 == Description ==
 
@@ -16,7 +16,6 @@ A comprehensive WordPress plugin that tracks and manages versions of posts, page
 = Core Features =
 
 * **Version History for Posts/Pages**: Track every update of posts and pages including title, content, excerpt, status, and meta data
-* **WooCommerce Product Versioning**: Complete versioning support for WooCommerce products including prices, stock, SKU, variations, attributes, and product data
 * **Media File Versioning**: Automatically detect file replacements and store previous versions
 * **Manual Snapshots**: Create versions on-demand from the WordPress editor
 * **Auto Backups**: Configurable intervals (5/15/60 minutes) with smart versioning
@@ -34,7 +33,6 @@ A comprehensive WordPress plugin that tracks and manages versions of posts, page
 * Automatic cleanup of old versions
 * Two-level activity log view (Posts → Revisions)
 * WordPress-style list tables with pagination
-* **WooCommerce Integration**: Automatic versioning of products, variations, product meta, gallery images, downloads, categories, tags, and attributes
 * **Product Variation Support**: Track changes to variable product variations including prices, stock, and attributes
 * **Product Data Tracking**: Complete tracking of product prices (regular/sale), stock status, SKU, dimensions, shipping class, tax settings, and more
 * **WordPress Options Logging**: Tracks all changes to WordPress settings pages (General, Reading, Writing, Media, Permalinks, etc.) and plugin settings
@@ -71,7 +69,7 @@ A comprehensive WordPress plugin that tracks and manages versions of posts, page
 
 = Does this work with custom post types? =
 
-The plugin versions posts, pages, and WooCommerce products. Support for additional custom post types may be added in future versions.
+The plugin versions posts, and pages. Support for additional custom post types may be added in future versions.
 
 = How much storage space does this use? =
 
@@ -93,19 +91,6 @@ The plugin is designed to be lightweight. It uses custom database tables, only c
 
 Yes, the plugin captures the complete post content including Gutenberg blocks, classic editor content, and page builder shortcodes/markup.
 
-= Does this work with WooCommerce? =
-
-Yes! The plugin includes full WooCommerce integration. When WooCommerce is active, the plugin automatically versions:
-* Product data (prices, stock, SKU, dimensions, shipping, tax settings)
-* Product variations (for variable products)
-* Product attributes and meta data
-* Product gallery images
-* Product downloads
-* Product categories and tags
-* Featured images
-
-All WooCommerce product versions can be rolled back just like posts and pages. The plugin adds a "Product Versions" meta box to the product editor for easy access to version history.
-
 == Screenshots ==
 
 1. Version History Meta Box - Version history displayed in the post editor sidebar
@@ -120,7 +105,6 @@ All WooCommerce product versions can be rolled back just like posts and pages. T
 = 1.0.0 =
 * Initial release
 * Post/page versioning with auto-backup
-* WooCommerce product versioning with complete product data tracking
 * Media file versioning
 * Manual snapshots
 * Rollback functionality
@@ -133,7 +117,6 @@ All WooCommerce product versions can be rolled back just like posts and pages. T
 * Featured image tracking
 * WordPress-style list tables
 * Two-level activity log view (Posts → Revisions)
-* WooCommerce integration (products, variations, attributes, meta, gallery, downloads)
 
 == Upgrade Notice ==
 
@@ -150,7 +133,7 @@ Initial release of Content/Media Versioning & Revision Manager.
 
 = Hooks and Filters =
 
-* Actions: `save_post`, `wp_insert_post`, `rest_after_insert_post`, `acf/save_post`, `add_attachment`, `wp_update_attachment_metadata`, `woocommerce_update_product`, `woocommerce_save_product_variation`, `woocommerce_process_product_meta`, `woocommerce_product_gallery_attachment_ids`, `update_option`, `add_option`, `delete_option`
+* Actions: `save_post`, `wp_insert_post`, `rest_after_insert_post`, `acf/save_post`, `add_attachment`, `wp_update_attachment_metadata`, `update_option`, `add_option`, `delete_option`
 * Filters: `cron_schedules`, `plugin_action_links`, `attachment_fields_to_edit`, `pre_update_option`
 
 == Support ==
@@ -159,5 +142,5 @@ For support, bug reports, and feature requests, please visit the plugin's suppor
 
 == Credits ==
 
-Built with WordPress best practices and follows WordPress coding standards. Compatible with major WordPress plugins including ACF and WooCommerce.
+Built with WordPress best practices and follows WordPress coding standards. Compatible with major WordPress plugins including ACF.
 
